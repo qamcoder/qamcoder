@@ -1,27 +1,34 @@
-👋 Hello, I'm Ibrahim!
-Welcome to my GitHub profile! I’m a passionate Computer Science student currently diving deep into the world of software development, problem-solving, and technology exploration.
+# Hi, I'm Ibrahim Qamar
 
-📖 About Me
-  🎓 Current Studies: Intermediate Computer Science (ICS) with a focus on Physics at Punjab College (PGC) in Sialkot, Pakistan.
-  📚 CS Journey: Currently working through Harvard’s CS50x course to build a solid foundation in programming and computer science.
-  💡 Interest Areas: Software development, ethical hacking, and creating efficient data structures.
-  🧠 Skills: Python, C, HTML/CSS, Flask, Git, and version control.
-🚀 Current Projects and Learning
-  CS50 Assignments: Tackling Harvard’s CS50 problem sets and building projects that push my programming skills.
-  Flask Web Development: Creating interactive web applications with Flask.
-  MOS 100 Certification: Improving proficiency in MS Word and Excel through the MOS 100 course.
-🖥️ Technologies & Tools
-  Programming Languages: Python, C
-  Web Development: HTML, CSS, Flask
-  Tools: Git, VS Code
-  Learning More About: JavaScript, databases (SQL), advanced Flask features
-🏆 Achievements
-   Nothindg special till now.
-🌱 Goals
-  Short Term: Complete the CS50x course and deepen my understanding of algorithms.
-  Long Term: Become a skilled software developer and data engineer.
-📬 Connect with Me
-  Chess.com: broly-uchiha
-  instagram: ibrahim_qamarz
-  Email: ibrahimqamar217@gmail.com
-  Thanks for visiting my GitHub! I’m always open to collaborating on exciting projects, so feel free to reach out.
+**Computer Science student at UET Lahore, working towards AI and machine learning.**
+I like understanding how things work, then building something useful with it.
+
+## Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [College Management System](https://github.com/qamcoder/College-management-system) ([demo](https://youtu.be/LH99Q20VUj8)) | Role-based student, teacher and attendance management (my CS50x final project) | Python, Flask, SQLite |
+| [EyeHub Surgical](https://qamcoder.github.io/EyeHubSurgical/) | Static catalogue page for surgical instruments, built to practise UI | HTML, CSS, JavaScript |
+| Khata *(in development)* | Console app for tracking personal income and expenses | C++ |
+
+## Toolbox
+
+**Languages:** Python · C · C++ · SQL · HTML/CSS · JavaScript
+**Tools:** Flask · SQLite · Git · VS Code
+
+## Now
+
+-  First semester of BS Computer Science
+-  Building Khata and strengthening C++
+-  Learning the foundations of AI/ML
+
+
+## Background
+
+Interested in how computers work on the low level since I was in school. That lead to me taking **100 days of code** by **code with Harry** 
+Completed **CS50x** (35+ problem sets and a final project) by the start of 2026.
+
+
+## Contact
+
+Open to collaboration, internships and research opportunities: [ibrahimqamar217@gmail.com](mailto:ibrahimqamar217@gmail.com)
